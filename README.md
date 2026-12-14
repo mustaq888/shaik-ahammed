@@ -1,20 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Wishlist Products — Academic Project Presentation
 
-# Run and deploy your AI Studio app
+A React and TypeScript interactive presentation for the team academic project about wishlist product price comparison. The slides explain the problem, proposed approach and project architecture. Presentation content describes a concept; it is not evidence of an implemented scraping or ML production service.
 
-This contains everything you need to run your app locally.
+## Stack
+React 19, TypeScript, Vite, Tailwind CSS and Motion.
 
-View your app in AI Studio: https://ai.studio/apps/0e5ef96d-97f1-451b-9e99-9633edf8fabc
+## Run locally
+```sh
+npm ci
+npm run dev
+```
+Build: `npm run build`. Type-check: `npm run lint`. The presentation has no verified database requirement; configure any API credentials only if actually needed, using ignored local environment files.
 
-## Run Locally
+## Demo
+[Vercel demo](https://shaik-ahammed.vercel.app)
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Team attribution is retained in the presentation.
